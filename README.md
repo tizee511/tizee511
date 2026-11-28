@@ -84,47 +84,55 @@ I value clear architecture, readable code, careful debugging, and steady improve
 - GitHub
 - Postman
 - Linux / WSL2🚀 Featured Projects
-🛒 E-Commerce Platform
-Independent development · Completed
-
-An e-commerce web application built independently with Laravel and modern frontend tools, combining storefront interfaces with application workflows.
-
-Laravel Livewire MySQL JavaScript Docker
-
-Explore repository
-🩺 NODISC Clinic Website
-Independent development · In development
-
-A clinic-focused web experience with medical information, interactive pages, and commerce-related features.
-
-React TypeScript Vite Tailwind CSS
-
-Explore repository
-🏥 Hospital Management System
-Educational project — implemented and extended · In development
-
-An administrative system for managing doctors, patients, departments, medical services, invoices, and financial accounts.
-
-Laravel 12 Livewire 4 MySQL Docker
-
-Private repository — project code is not publicly accessible.
-🧾 Invoices & Debt Collection
-Educational project — implemented and extended · Completed
-
-A Laravel-based project focused on invoicing and debt-collection workflows.
-
-PHP Laravel MySQL Blade
-
-Explore repository
-🎓 School Management System
-Educational project — implemented and extended · Completed
-
-A school administration project developed through guided learning and further practical implementation.
-
-Laravel Livewire MySQL Docker
-
-Repository link (access not verified)
-🧠 Development Approach
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 E-Commerce Platform</h3>
+      <p><strong>Independent project</strong> · ✅ Completed</p>
+      <p>An independently developed e-commerce application with storefront and business workflows.</p>
+      <p><strong>Stack:</strong> Laravel · Livewire · MySQL · JavaScript · Docker</p>
+      <p><a href="https://github.com/tizee511/Ecommerce-Main"><strong>View Repository</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🩺 NODISC Clinic Website</h3>
+      <p><strong>Independent project</strong> · 🚧 In development</p>
+      <p>A medical clinic web experience with responsive pages, appointment flows and commerce-related features.</p>
+      <p><strong>Stack:</strong> React · TypeScript · Vite · Tailwind CSS</p>
+      <p><a href="https://github.com/tizee511/nodisc-clinic"><strong>View Repository</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏥 Hospital Management System</h3>
+      <p><strong>Educational project, implemented & extended</strong> · 🚧 In development</p>
+      <p>Hospital administration workflows for doctors, patients, departments, services and invoicing.</p>
+      <p><strong>Stack:</strong> Laravel 12 · Livewire 4 · MySQL · Docker</p>
+      <p>🔒 <strong>Private Repository</strong> · Code not publicly accessible</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 Invoices & Debt Collection</h3>
+      <p><strong>Educational project, implemented & extended</strong> · ✅ Completed</p>
+      <p>An invoicing and collection system developed through guided practice and further implementation.</p>
+      <p><strong>Stack:</strong> PHP · Laravel · MySQL · Blade</p>
+      <p><a href="https://github.com/tizee511/Invoices-Project"><strong>View Repository</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 School Management System</h3>
+      <p><strong>Educational project, implemented & extended</strong> · ✅ Completed</p>
+      <p>A school management application developed through learning and practical implementation.</p>
+      <p><strong>Stack:</strong> Laravel · Livewire · MySQL · Docker</p>
+      <p><a href="https://github.com/tizee511/School-Management-System"><strong>Repository Link</strong></a> <em>(access not verified)</em></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔍 More Development Work</h3>
+      <p>Explore additional code, experiments and technical work on GitHub.</p>
+      <p><a href="https://github.com/tizee511?tab=repositories"><strong>Browse Repositories</strong></a></p>
+    </td>
+  </tr>
+</table>
+---🧠 Development Approach
 01 · Understand	02 · Design	03 · Build	04 · Verify
 Clarify requirements	Plan data & structure	Implement in small steps	Test, debug & refine
 
