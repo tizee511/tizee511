@@ -4,64 +4,110 @@
 
 
 
-<!-- Profile README | GitHub: tizee511 --><div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:020617,45:0E7490,100:22D3EE&amp;height=200&amp;section=header&amp;text=FULL-STACK%20WEB%20DEVELOPER&amp;fontSize=30&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=Laravel%20%E2%80%A2%20Livewire%20%E2%80%A2%20Modern%20Web%20Applications&amp;descSize=15&amp;descAlignY=60" width="100%" alt="Full-Stack Web Developer profile banner" /> <h1>Nashwan Hatem</h1> <p><strong>Full-Stack Web Developer · Laravel Backend Engineering</strong></p> <p> <a href="https://github.com/tizee511?tab=repositories"><img src="https://img.shields.io/badge/Explore_Projects-0F172A?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore projects" /></a> <a href="https://www.linkedin.com/in/%F0%93%86%A9eng-nashwan-hatem%F0%93%85%93%F0%93%86%AA-38599b252"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a> <a href="mailto:nashwanqiad@gmail.com"><img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a> </p> </div>
-<h2 align="center">👨‍💻 About Me</h2><p align="center"> I develop end-to-end web applications, combining responsive interfaces with reliable backend logic and well-structured databases. </p><p align="center"> My primary focus is <strong>Laravel-based applications</strong>, with hands-on experience in Livewire, REST APIs, MySQL and Docker. I value readable code, careful debugging and continuous improvement. </p>
+
+
+
+
+
+<!-- GitHub Profile README | clean, readable GitHub-compatible layout --><p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:020617,52:0e7490,100:22d3ee&amp;height=180&amp;section=header&amp;text=FULL-STACK%20WEB%20DEVELOPER&amp;fontSize=31&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Laravel%20%7C%20Livewire%20%7C%20Modern%20Web%20Applications&amp;descSize=15&amp;descAlignY=62" width="100%" alt="Full-Stack Web Developer" /> </p><p align="center"> <a href="https://github.com/tizee511?tab=repositories"><img src="https://img.shields.io/badge/Explore_Projects-0F172A?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore projects" /></a> <a href="https://www.linkedin.com/in/%F0%93%86%A9eng-nashwan-hatem%F0%93%85%93%F0%93%86%AA-38599b252"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a> <a href="mailto:nashwanqiad@gmail.com"><img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email contact" /></a> </p>
+<h2 align="center">👨‍💻 About Me</h2>
+<p align="center"> I build web applications that connect <strong>responsive interfaces, reliable backend logic, and well-structured data</strong>.
+  My core development stack is <strong>PHP, Laravel, Livewire, and MySQL</strong>, supported by modern frontend tools and containerized development environments. </p>
+  <p align="center"> I focus on <strong>clear architecture, maintainable code, debugging, and continuous improvement</strong> through independently developed and extended learning projects. </p>
+  <br>
 <h2 align="center">🧭 Areas of Expertise</h2>
-⚙️ Backend Engineering: Laravel applications, authentication, validation and REST APIs.
-🎨 Frontend Development: Responsive layouts, JavaScript interfaces, Blade and Livewire.
-🗄️ Database Development: Data modeling, relationships, MySQL and MongoDB.
-🐳 Development Workflow: Docker, Linux / WSL2, Git, GitHub and Postman.
-<h2 align="center">🛠️ Technologies &amp; Tools</h2><h3 align="center">🎨 Frontend Development</h3><p align="center"> <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind&amp;theme=dark" alt="HTML CSS JavaScript Bootstrap Tailwind CSS" /> </p>
-HTML5
-CSS3
-JavaScript
-Bootstrap
-Tailwind CSS
-<h3 align="center">⚡ Backend Development</h3><p align="center"> <img src="https://skillicons.dev/icons?i=php,laravel&amp;theme=dark" alt="PHP Laravel" /> </p>
-PHP
-Laravel
-Livewire
-REST APIs
-<h3 align="center">🗃️ Databases</h3><p align="center"> <img src="https://skillicons.dev/icons?i=mysql,mongodb&amp;theme=dark" alt="MySQL MongoDB" /> </p>
-MySQL
-MongoDB
-<h3 align="center">🧰 Development Tools</h3><p align="center"> <img src="https://skillicons.dev/icons?i=docker,git,github,postman,linux&amp;theme=dark" alt="Docker Git GitHub Postman Linux" /> </p>
-Docker
-Git
-GitHub
-Postman
-Linux / WSL2
-<h2 align="center">🚀 Featured Projects</h2>
-Project	Details
-🛒 E-Commerce Platform
-Role: Independently developed
-Overview: E-commerce application with storefront and business workflows.
-Stack: Laravel, Livewire, MySQL, JavaScript, Docker
-Repository: Ecommerce-Main
-🩺 NODISC Clinic Website
-Role: Independently developed
-Overview: Responsive clinic website with service pages and an online store experience.
-Stack: React, TypeScript, Vite, Tailwind CSS
-Repository: nodisc-clinic
-🏥 Hospital Management System
-Role: Educational project, implemented and extended
-Overview: Administration of doctors, patients, services, invoices and financial workflows.
-Stack: Laravel 12, Livewire 4, MySQL, Docker
-Repository: 🔒 Private
-🧾 Invoices & Debt Collection
-Role: Educational project, implemented and extended
-Overview: Invoicing and collection workflows.
-Stack: Laravel, PHP, MySQL, Blade
-Repository: Invoices-Project
-🎓 School Management System
-Role: Educational project, implemented and extended
-Overview: School administration features developed through practice.
-Stack: Laravel, Livewire, MySQL, Docker
-Repository: Private or not publicly accessible (link not verified)
-<h2 align="center">🎯 Engineering Approach</h2><p align="center"> <strong>Understand → Design → Build → Test → Improve</strong> </p><h2 align="center">📈 Currently Improving</h2>
-Automated testing and maintainability
-Application security and authorization
-API design and software architecture
-Deployment and delivery workflows
-<h2 align="center">🤝 Connect</h2><p align="center"> <a href="https://www.linkedin.com/in/%F0%93%86%A9eng-nashwan-hatem%F0%93%85%93%F0%93%86%AA-38599b252"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a> <a href="https://x.com/tizee_511"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a> <a href="https://instagram.com/n_78o_n.q"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a> <a href="mailto:nashwanqiad@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a> </p><p align="center"> <strong>Build with intention · Improve through practice</strong> </p>
+<br>
+<table align="center"> 
+  <tr> <td width="50%" valign="top"> <h3 align="center">⚙️ Backend Engineering</h3> 
+    <ul> 
+              <li>Application logic with Laravel</li>
+              <li>Authentication and authorization</li> 
+              <li>Request validation and REST APIs</li>
+              <li>Maintainable application architecture</li>
+    </ul> 
+  </td> 
+    <td width="50%" valign="top"> 
+      <h3 align="center">🎨 Frontend Development</h3> 
+      <ul> <li>Responsive user interfaces</li>
+        <li>HTML, CSS, and JavaScript</li> 
+        <li>Bootstrap and Tailwind CSS</li> 
+        <li>Interactive components with Livewire</li>
+      </ul> 
+    </td> 
+  </tr> 
+  <tr> 
+    <td width="50%" valign="top"> 
+      <h3 align="center">🗄️ Database Development</h3> 
+      <ul> 
+        <li>MySQL and MongoDB</li> 
+        <li>Data modeling and relationships</li> 
+        <li>Queries and data integration</li> 
+        <li>Business data workflows</li> 
+      </ul> 
+    </td> 
+    <td width="50%" valign="top"> 
+      <h3 align="center">🐳 Development Workflow</h3> 
+      <ul> 
+        <li>Docker and Linux / WSL2</li> 
+        <li>Git and GitHub collaboration</li>
+        <li>API testing with Postman</li>
+        <li>Environment setup and troubleshooting</li> 
+      </ul> 
+    </td> 
+  </tr> 
+</table>
+<br> <br>
+<h2 align="center">🛠️ Technologies &amp; Tools</h2>
+<br> <br>
+<table align="center"> 
+  <tr> 
+    <td width="50%" valign="top"> 
+      <h3 align="center">Frontend</h3> 
+      <p align="center"> 
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" /> 
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS3" /> 
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" /> 
+      </p> 
+      <ul> 
+        <li>HTML5</li>
+        <li>CSS3</li> 
+        <li>JavaScript</li>
+        <li>Bootstrap</li> 
+        <li>Tailwind CSS</li>
+      </ul> </td> 
+    <td width="50%" valign="top"> 
+        <h3 align="center">Backend &amp; APIs</h3> 
+      <p align="center"> 
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" /> 
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel" /> 
+        <img src="https://img.shields.io/badge/Livewire-4E56A6?style=flat-square" alt="Livewire" /> 
+      </p> 
+      <ul> 
+        <li>PHP</li> 
+        <li>Laravel</li>
+        <li>Livewire</li> 
+        <li>REST APIs</li> 
+      </ul> 
+    </td> </tr> 
+  <tr> 
+    <td width="50%" valign="top"> <h3 align="center">Databases</h3>
+      <p align="center"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" /> 
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" /> 
+      </p> <ul> <li>MySQL</li> <li>MongoDB</li> </ul> </td> 
+    <td width="50%" valign="top"> <h3 align="center">Tools &amp; Environment</h3> 
+      <p align="center"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" /> 
+        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" /> 
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux" /> </p>
+      <ul>
+        <li>Docker</li> 
+        <li>Git and GitHub</li> 
+        <li>Postman</li> 
+        <li>Linux / WSL2</li> 
+      </ul> </td> </tr> 
+</table>
+<br> <br>
+<h2 align="center">🚀 Featured Projects</h2><table> <tr> <td width="50%" valign="top"> <h3 align="center">🛒 E-Commerce Platform</h3> <p align="center"><img src="https://img.shields.io/badge/Completed-166534?style=flat-square" alt="Completed" /></p> <p><strong>Role:</strong> Independently developed</p> <p><strong>Overview:</strong> E-commerce application with storefront and business workflows.</p> <p><strong>Tech:</strong> Laravel · Livewire · MySQL · JavaScript</p> <p align="center"><a href="https://github.com/tizee511/Ecommerce-Main"><strong>View repository</strong></a></p> </td> <td width="50%" valign="top"> <h3 align="center">🩺 NODISC Clinic Website</h3> <p align="center"><img src="https://img.shields.io/badge/In_Development-B45309?style=flat-square" alt="In development" /></p> <p><strong>Role:</strong> Independently developed</p> <p><strong>Overview:</strong> Clinic website with responsive content, appointment-related flows and a medical store experience.</p> <p><strong>Tech:</strong> React · TypeScript · Vite · Tailwind CSS</p> <p align="center"><a href="https://github.com/tizee511/nodisc-clinic"><strong>View repository</strong></a></p> </td> </tr> <tr> <td width="50%" valign="top"> <h3 align="center">🏥 Hospital Management System</h3> <p align="center"><img src="https://img.shields.io/badge/In_Development-B45309?style=flat-square" alt="In development" /></p> <p><strong>Role:</strong> Educational project, implemented and extended</p> <p><strong>Overview:</strong> Administration workflows for patients, doctors, services and invoices.</p> <p><strong>Tech:</strong> Laravel 12 · Livewire 4 · MySQL · Docker</p> <p align="center"><strong>Private repository</strong></p> </td> <td width="50%" valign="top"> <h3 align="center">🧾 Invoices &amp; Debt Collection</h3> <p align="center"><img src="https://img.shields.io/badge/Completed-166534?style=flat-square" alt="Completed" /></p> <p><strong>Role:</strong> Educational project, implemented and extended</p> <p><strong>Overview:</strong> Invoice and collection workflows developed through practical learning.</p> <p><strong>Tech:</strong> PHP · Laravel · MySQL · Blade</p> <p align="center"><a href="https://github.com/tizee511/Invoices-Project"><strong>View repository</strong></a></p> </td> </tr> <tr> <td width="50%" valign="top"> <h3 align="center">🎓 School Management System</h3> <p align="center"><img src="https://img.shields.io/badge/Completed-166534?style=flat-square" alt="Completed" /></p> <p><strong>Role:</strong> Educational project, implemented and extended</p> <p><strong>Overview:</strong> School administration application developed through hands-on practice.</p> <p><strong>Tech:</strong> Laravel · Livewire · MySQL · Docker</p> <p align="center"><strong>Repository link not currently accessible</strong></p> </td> <td width="50%" valign="top"> <h3 align="center">📂 More Work</h3> <p>More development projects, experiments and code samples are available through the GitHub repository list.</p> <p align="center"><a href="https://github.com/tizee511?tab=repositories"><strong>Explore repositories</strong></a></p> </td> </tr> </table>
+<h2 align="center">🧠 Development Approach</h2><p align="center"><strong>Understand the problem → Plan the solution → Build incrementally → Test &amp; improve</strong></p>
+<h2 align="center">📈 Currently Improving</h2><table> <tr> <td width="50%" valign="top"> <ul> <li>Automated testing and reliability</li> <li>Application security and authorization</li> </ul> </td> <td width="50%" valign="top"> <ul> <li>API design and code architecture</li> <li>Deployment and performance</li> </ul> </td> </tr> </table>
+<h2 align="center">🤝 Connect</h2><p align="center"> <a href="https://www.linkedin.com/in/%F0%93%86%A9eng-nashwan-hatem%F0%93%85%93%F0%93%86%AA-38599b252"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a> <a href="https://x.com/tizee_511"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a> <a href="https://instagram.com/n_78o_n.q"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a> <a href="mailto:nashwanqiad@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a> </p><p align="center"><strong>Build with intention · Improve through practice</strong></p><p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:22d3ee,50:0e7490,100:020617&amp;height=90&amp;section=footer" width="100%" alt="Decorative footer" /> </p>
 
