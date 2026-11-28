@@ -18,6 +18,7 @@ engineering_mindset:
   - Test and debug deliberately
   - Improve and document
 🧭 Engineering Expertise
+<br> <br>
 <table>
 <tr>
 <td width="50%" valign="top">
