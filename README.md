@@ -53,7 +53,7 @@ I value clear architecture, readable code, careful debugging, and steady improve
     </td>
   </tr>
 </table>🛠️ Technologies & Tools
-<p align="center"><strong>Frontend Development</strong></p>
+<h3 align="center">Frontend Development</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind&theme=dark" alt="HTML5, CSS3, JavaScript, Bootstrap, Tailwind CSS" />
 </p>
@@ -61,7 +61,7 @@ I value clear architecture, readable code, careful debugging, and steady improve
 - CSS3
 - JavaScript
 - Bootstrap
-- Tailwind CSS<p align="center"><strong>Backend Development & APIs</strong></p>
+- Tailwind CSS<h3 align="center">Backend Development & APIs</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel&theme=dark" alt="PHP, Laravel" />
   <img src="https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge&logo=livewire&logoColor=white" alt="Livewire" />
@@ -70,12 +70,12 @@ I value clear architecture, readable code, careful debugging, and steady improve
 - PHP
 - Laravel
 - Livewire
-- REST APIs<p align="center"><strong>Databases</strong></p>
+- REST APIs<h3 align="center">Databases</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="MySQL, MongoDB" />
 </p>
 - MySQL
-- MongoDB<p align="center"><strong>Development Tools & Environment</strong></p>
+- MongoDB<h3 align="center">Development Tools & Environment</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=docker,git,github,postman,linux&theme=dark" alt="Docker, Git, GitHub, Postman, Linux" />
 </p>
@@ -87,52 +87,51 @@ I value clear architecture, readable code, careful debugging, and steady improve
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛒 E-Commerce Platform</h3>
-      <p><strong>Independent project</strong> · ✅ Completed</p>
-      <p>An independently developed e-commerce application with storefront and business workflows.</p>
-      <p><strong>Stack:</strong> Laravel · Livewire · MySQL · JavaScript · Docker</p>
-      <p><a href="https://github.com/tizee511/Ecommerce-Main"><strong>View Repository</strong></a></p>
+      <h4>🛒 E-Commerce Platform</h4>
+      <p><strong>Independent project</strong> · ✅ Completed<br/>
+      An independently developed e-commerce application with storefront and business workflows.<br/>
+      <strong>Stack:</strong> Laravel · Livewire · MySQL · JavaScript · Docker<br/>
+      <a href="https://github.com/tizee511/Ecommerce-Main"><strong>View Repository</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🩺 NODISC Clinic Website</h3>
-      <p><strong>Independent project</strong> · 🚧 In development</p>
-      <p>A medical clinic web experience with responsive pages, appointment flows and commerce-related features.</p>
-      <p><strong>Stack:</strong> React · TypeScript · Vite · Tailwind CSS</p>
-      <p><a href="https://github.com/tizee511/nodisc-clinic"><strong>View Repository</strong></a></p>
+      <h4>🩺 NODISC Clinic Website</h4>
+      <p><strong>Independent project</strong> · 🚧 In development<br/>
+      A medical clinic web experience with responsive pages, appointment flows and commerce-related features.<br/>
+      <strong>Stack:</strong> React · TypeScript · Vite · Tailwind CSS<br/>
+      <a href="https://github.com/tizee511/nodisc-clinic"><strong>View Repository</strong></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏥 Hospital Management System</h3>
-      <p><strong>Educational project, implemented & extended</strong> · 🚧 In development</p>
-      <p>Hospital administration workflows for doctors, patients, departments, services and invoicing.</p>
-      <p><strong>Stack:</strong> Laravel 12 · Livewire 4 · MySQL · Docker</p>
-      <p>🔒 <strong>Private Repository</strong> · Code not publicly accessible</p>
+      <h4>🏥 Hospital Management System</h4>
+      <p><strong>Educational project, implemented & extended</strong> · 🚧 In development<br/>
+      Hospital administration workflows for doctors, patients, departments, services and invoicing.<br/>
+      <strong>Stack:</strong> Laravel 12 · Livewire 4 · MySQL · Docker<br/>
+      🔒 <strong>Private Repository</strong> · Code not publicly accessible</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧾 Invoices & Debt Collection</h3>
-      <p><strong>Educational project, implemented & extended</strong> · ✅ Completed</p>
-      <p>An invoicing and collection system developed through guided practice and further implementation.</p>
-      <p><strong>Stack:</strong> PHP · Laravel · MySQL · Blade</p>
-      <p><a href="https://github.com/tizee511/Invoices-Project"><strong>View Repository</strong></a></p>
+      <h4>🧾 Invoices & Debt Collection</h4>
+      <p><strong>Educational project, implemented & extended</strong> · ✅ Completed<br/>
+      An invoicing and collection system developed through guided practice and further implementation.<br/>
+      <strong>Stack:</strong> PHP · Laravel · MySQL · Blade<br/>
+      <a href="https://github.com/tizee511/Invoices-Project"><strong>View Repository</strong></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎓 School Management System</h3>
-      <p><strong>Educational project, implemented & extended</strong> · ✅ Completed</p>
-      <p>A school management application developed through learning and practical implementation.</p>
-      <p><strong>Stack:</strong> Laravel · Livewire · MySQL · Docker</p>
-      <p><a href="https://github.com/tizee511/School-Management-System"><strong>Repository Link</strong></a> <em>(access not verified)</em></p>
+      <h4>🎓 School Management System</h4>
+      <p><strong>Educational project, implemented & extended</strong> · ✅ Completed<br/>
+      A school management application developed through learning and practical implementation.<br/>
+      <strong>Stack:</strong> Laravel · Livewire · MySQL · Docker<br/>
+      <a href="https://github.com/tizee511/School-Management-System"><strong>Repository Link</strong></a> <em>(access not verified)</em></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔍 More Development Work</h3>
-      <p>Explore additional code, experiments and technical work on GitHub.</p>
-      <p><a href="https://github.com/tizee511?tab=repositories"><strong>Browse Repositories</strong></a></p>
+      <h4>🔍 More Development Work</h4>
+      <p>Explore additional code, experiments and technical work on GitHub.<br/>
+      <a href="https://github.com/tizee511?tab=repositories"><strong>Browse Repositories</strong></a></p>
     </td>
   </tr>
-</table>
----🧠 Development Approach
+</table>🧠 Development Approach
 01 · Understand	02 · Design	03 · Build	04 · Verify
 Clarify requirements	Plan data & structure	Implement in small steps	Test, debug & refine
 
