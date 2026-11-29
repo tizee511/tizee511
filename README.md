@@ -14,7 +14,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0e7490,100:020617&height=145&section=header&text=NASHWAN%20HATEM&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=FULL-STACK%20DEVELOPER%20%7C%20LARAVEL%20ENGINEER&descAlignY=70&descSize=17" width="100%" alt="Nashwan Hatem | Full-Stack Developer" />
   
 Senior skills are built through deliberate practice, clear architecture, and reliable delivery.
-<br>
+<br><br>
 Laravel · PHP · MySQL · Livewire · Docker
 <br>
 <a href="https://github.com/tizee511?tab=repositories">
@@ -30,7 +30,7 @@ Laravel · PHP · MySQL · Livewire · Docker
 <p align="center"> I build web applications that connect <strong>responsive interfaces, reliable backend logic, and well-structured data</strong>.
   My core development stack is <strong>PHP, Laravel, Livewire, and MySQL</strong>, supported by modern frontend tools and containerized development environments. </p>
   <p align="center"> I focus on <strong>clear architecture, maintainable code, debugging, and continuous improvement</strong> through independently developed and extended learning projects. </p>
-  <br><br>
+  <br>
 <h1 >🧭 Areas of Expertise</h1>
 <br> 
 <table align="center"> 
@@ -75,7 +75,7 @@ Laravel · PHP · MySQL · Livewire · Docker
   </tr> 
 </table>
 <br>
-<h1>🛠️ Technologies &amp; Tools</h>
+<h1>🛠️ Technologies &amp; Tools</h1>
 <br> 
 <table align="center"> 
   <tr> 
@@ -106,7 +106,8 @@ Laravel · PHP · MySQL · Livewire · Docker
         <li>Livewire</li> 
         <li>REST APIs</li> 
       </ul> 
-    </td> </tr> 
+    </td> 
+  </tr> 
   <tr> 
     <td width="50%" valign="top"> <h3 align="center">Databases</h3>
       <p align="center"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" /> 
@@ -123,7 +124,7 @@ Laravel · PHP · MySQL · Livewire · Docker
         <li>Linux / WSL2</li> 
       </ul> </td> </tr> 
 </table>
-<br>
+<br> 
 <h1>🚀 Featured Projects</h1>
 <br>
 <table align="center"> 
@@ -169,14 +170,13 @@ Laravel · PHP · MySQL · Livewire · Docker
           <strong>Explore repositories</strong></a></p> </td> </tr> </table>
 <br> 
 <h1>🧠 Development Approach</h1>
-<br> 
 <p align="center"><strong>Understand the problem → Plan the solution → Build incrementally → Test &amp; improve</strong></p>
 <br> 
 <h1>📈 Currently Improving</h1>
 <br> 
 <table align="center"> <tr> <td width="50%" valign="top"> <ul> <li>Automated testing and reliability</li> <li>Application security and authorization</li> </ul> </td> <td width="50%" valign="top"> <ul> <li>API design and code architecture</li> <li>Deployment and performance</li> </ul> </td> </tr> </table>
 <br> 
-<h2 align="center">🤝 Connect</h2>
+<h1 align="center">🤝 Connect</h1>
 <br>
 <p align="center"> 
   <a href="https://www.linkedin.com/in/%F0%93%86%A9eng-nashwan-hatem%F0%93%85%93%F0%93%86%AA-38599b252">
