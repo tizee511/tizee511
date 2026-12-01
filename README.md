@@ -50,43 +50,43 @@ currently_learning:
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="left" valign="top">
       <h3 align="center">⚙️ Backend &amp; APIs</h3>
-      <p align="center">
-        • Application logic with <strong>Laravel</strong><br>
-        • REST APIs and request validation<br>
-        • Authentication and authorization<br>
-        • Repository Pattern and code organization
-      </p>
+      <ul>
+        <li>Application logic with <strong>Laravel</strong></li>
+        <li>REST APIs and request validation</li>
+        <li>Authentication and authorization</li>
+        <li>Repository Pattern and code organization</li>
+      </ul>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="left" valign="top">
       <h3 align="center">🌐 Frontend</h3>
-      <p align="center">
-        • Interactive <strong>React</strong> and Livewire interfaces<br>
-        • Responsive layouts with Tailwind CSS<br>
-        • HTML, CSS, JavaScript and TypeScript<br>
-        • Reusable components and Blade templates
-      </p>
+      <ul>
+        <li>Interactive <strong>React</strong> and Livewire interfaces</li>
+        <li>Responsive layouts with Tailwind CSS</li>
+        <li>HTML, CSS, JavaScript and TypeScript</li>
+        <li>Reusable components and Blade templates</li>
+      </ul>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="left" valign="top">
       <h3 align="center">🗄️ Databases</h3>
-      <p align="center">
-        • MySQL and MongoDB<br>
-        • Data modeling and relationships<br>
-        • Queries and application data workflows<br>
-        • Database integration
-      </p>
+      <ul>
+        <li>MySQL and MongoDB</li>
+        <li>Data modeling and relationships</li>
+        <li>Queries and application data workflows</li>
+        <li>Database integration</li>
+      </ul>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="left" valign="top">
       <h3 align="center">🐳 Development Workflow</h3>
-      <p align="center">
-        • Docker and containerized environments<br>
-        • Linux and WSL2<br>
-        • Git and GitHub collaboration<br>
-        • API testing and debugging with Postman
-      </p>
+      <ul>
+        <li>Docker and containerized environments</li>
+        <li>Linux and WSL2</li>
+        <li>Git and GitHub collaboration</li>
+        <li>API testing and debugging with Postman</li>
+      </ul>
     </td>
   </tr>
 </table>
