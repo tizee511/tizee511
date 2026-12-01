@@ -46,9 +46,11 @@ currently_learning:
 
 ## `$ cat expertise.md`
 
-<table>
+<div align="center">
+
+<table align="center">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ### ⚙️ Backend & APIs
 
@@ -58,7 +60,7 @@ currently_learning:
 - Repository Pattern and code organization
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ### 🌐 Frontend
 
@@ -70,7 +72,7 @@ currently_learning:
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ### 🗄️ Databases
 
@@ -80,7 +82,7 @@ currently_learning:
 - Database integration
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ### 🐳 Development Workflow
 
@@ -92,6 +94,8 @@ currently_learning:
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
@@ -141,15 +145,56 @@ currently_learning:
 
 ## `$ ls projects/`
 
-| Project | Overview | Stack |
-| :---: | :---: | :---: |
-| **🏥 Hospital Management System**<br>Private repository | Patient, doctor, service and billing workflows.<br><sub>In development · Learning project, extended</sub> | Laravel 12 · Livewire 4<br>MySQL · Docker |
-| **📅 Event Management System**<br>[Repository](https://github.com/tizee511/Event-Management-System-EMS) | Event portal and administrative dashboards.<br><sub>Frontend-only prototype</sub> | React · TypeScript<br>Vite |
-| **🎓 School Management System**<br>[Repository](https://github.com/tizee511/School-Management-System) | School administration and academic workflows.<br><sub>Learning project, extended</sub> | Laravel · Blade<br>Livewire |
-| **🛒 E-Commerce Platform**<br>[Repository](https://github.com/tizee511/Ecommerce-Main) | Storefront and commerce workflows.<br><sub>Project</sub> | PHP · Laravel<br>MySQL · Livewire |
-| **🩺 NODISC Clinic**<br>[Repository](https://github.com/tizee511/nodisc-clinic) | Bilingual clinic website and medical store interface.<br><sub>In development</sub> | React · TypeScript<br>Vite · Tailwind CSS |
-| **🧾 Invoices & Debt Collection**<br>[Repository](https://github.com/tizee511/Invoices-Project) | Invoice and collection workflows.<br><sub>Learning project, extended</sub> | PHP · Laravel<br>MySQL · Blade |
-| **💻 Personal Portfolio**<br>[Repository](https://github.com/tizee511/Website-My) | Bilingual portfolio and project case studies.<br><sub>Project</sub> | React · TypeScript<br>Vite |
+<div align="center">
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Project</th>
+      <th align="center">Overview</th>
+      <th align="center">Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>🏥 Hospital Management System</strong><br>Private repository</td>
+      <td align="center">Patient, doctor, service and billing workflows.<br><sub>In development · Learning project, extended</sub></td>
+      <td align="center">Laravel 12 · Livewire 4<br>MySQL · Docker</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>📅 Event Management System</strong><br><a href="https://github.com/tizee511/Event-Management-System-EMS">Repository</a></td>
+      <td align="center">Event portal and administrative dashboards.<br><sub>Frontend-only prototype</sub></td>
+      <td align="center">React · TypeScript<br>Vite</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>🎓 School Management System</strong><br><a href="https://github.com/tizee511/School-Management-System">Repository</a></td>
+      <td align="center">School administration and academic workflows.<br><sub>Learning project, extended</sub></td>
+      <td align="center">Laravel · Blade<br>Livewire</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>🛒 E-Commerce Platform</strong><br><a href="https://github.com/tizee511/Ecommerce-Main">Repository</a></td>
+      <td align="center">Storefront and commerce workflows.<br><sub>Project</sub></td>
+      <td align="center">PHP · Laravel<br>MySQL · Livewire</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>🩺 NODISC Clinic</strong><br><a href="https://github.com/tizee511/nodisc-clinic">Repository</a></td>
+      <td align="center">Bilingual clinic website and medical store interface.<br><sub>In development</sub></td>
+      <td align="center">React · TypeScript<br>Vite · Tailwind CSS</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>🧾 Invoices & Debt Collection</strong><br><a href="https://github.com/tizee511/Invoices-Project">Repository</a></td>
+      <td align="center">Invoice and collection workflows.<br><sub>Learning project, extended</sub></td>
+      <td align="center">PHP · Laravel<br>MySQL · Blade</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>💻 Personal Portfolio</strong><br><a href="https://github.com/tizee511/Website-My">Repository</a></td>
+      <td align="center">Bilingual portfolio and project case studies.<br><sub>Project</sub></td>
+      <td align="center">React · TypeScript<br>Vite</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 ---
 
@@ -176,14 +221,44 @@ currently_learning:
 
 ## `$ ./connect.sh`
 
-| Platform | Link |
-| :---: | :---: |
-| GitHub | [tizee511](https://github.com/tizee511) |
-| Portfolio | [Website-My](https://github.com/tizee511/Website-My) |
-| LinkedIn | [Open LinkedIn](https://www.linkedin.com/in/%F0%93%86%A9eng-nashwan-hatem%F0%93%85%93%F0%93%86%AA-38599b252) |
-| X | [Open X](https://x.com/tizee_511) |
-| Instagram | [Open Instagram](https://instagram.com/n_78o_n.q) |
-| Email | [Send an email](mailto:nashwanqiad@gmail.com) |
+<div align="center">
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Platform</th>
+      <th align="center">Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">GitHub</td>
+      <td align="center"><a href="https://github.com/tizee511">tizee511</a></td>
+    </tr>
+    <tr>
+      <td align="center">Portfolio</td>
+      <td align="center"><a href="https://github.com/tizee511/Website-My">Website-My</a></td>
+    </tr>
+    <tr>
+      <td align="center">LinkedIn</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%F0%93%86%A9eng-nashwan-hatem%F0%93%85%93%F0%93%86%AA-38599b252">Open LinkedIn</a></td>
+    </tr>
+    <tr>
+      <td align="center">X</td>
+      <td align="center"><a href="https://x.com/tizee_511">Open X</a></td>
+    </tr>
+    <tr>
+      <td align="center">Instagram</td>
+      <td align="center"><a href="https://instagram.com/n_78o_n.q">Open Instagram</a></td>
+    </tr>
+    <tr>
+      <td align="center">Email</td>
+      <td align="center"><a href="mailto:nashwanqiad@gmail.com">Send an email</a></td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 ---
 
