@@ -197,8 +197,8 @@ currently_learning:
 ## `$ git log --stat`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tizee511&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;icon_color=58a6ff&amp;text_color=c9d1d9" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=tizee511&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;langs_count=8" height="165" alt="Repository language statistics" />
+  <img src="profile/stats.svg" height="165" alt="GitHub public repository statistics" />
+  <img src="profile/top-langs.svg" height="165" alt="Repository language statistics" />
 </div>
 
 <div align="center">
@@ -210,7 +210,11 @@ currently_learning:
 ## `$ cat activity.svg`
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tizee511&amp;bg_color=0d1117&amp;color=58a6ff&amp;line=58a6ff&amp;point=c9d1d9&amp;hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/snake.svg" />
+    <img src="profile/snake.svg" width="100%" alt="Animated GitHub contribution snake" />
+  </picture>
 </div>
 
 ---
