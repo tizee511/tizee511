@@ -48,51 +48,47 @@ currently_learning:
 
 <div align="center">
 
-<table align="center">
-<tr>
-<td width="50%" valign="top" align="center">
-
-### ⚙️ Backend & APIs
-
-- Application logic with **Laravel**
-- REST APIs and request validation
-- Authentication and authorization
-- Repository Pattern and code organization
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### 🌐 Frontend
-
-- Interactive **React** and Livewire interfaces
-- Responsive layouts with Tailwind CSS
-- HTML, CSS, JavaScript and TypeScript
-- Reusable components and Blade templates
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-
-### 🗄️ Databases
-
-- MySQL and MongoDB
-- Data modeling and relationships
-- Queries and application data workflows
-- Database integration
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### 🐳 Development Workflow
-
-- Docker and containerized environments
-- Linux and WSL2
-- Git and GitHub collaboration
-- API testing and debugging with Postman
-
-</td>
-</tr>
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3 align="center">⚙️ Backend &amp; APIs</h3>
+      <p align="center">
+        • Application logic with <strong>Laravel</strong><br>
+        • REST APIs and request validation<br>
+        • Authentication and authorization<br>
+        • Repository Pattern and code organization
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3 align="center">🌐 Frontend</h3>
+      <p align="center">
+        • Interactive <strong>React</strong> and Livewire interfaces<br>
+        • Responsive layouts with Tailwind CSS<br>
+        • HTML, CSS, JavaScript and TypeScript<br>
+        • Reusable components and Blade templates
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3 align="center">🗄️ Databases</h3>
+      <p align="center">
+        • MySQL and MongoDB<br>
+        • Data modeling and relationships<br>
+        • Queries and application data workflows<br>
+        • Database integration
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3 align="center">🐳 Development Workflow</h3>
+      <p align="center">
+        • Docker and containerized environments<br>
+        • Linux and WSL2<br>
+        • Git and GitHub collaboration<br>
+        • API testing and debugging with Postman
+      </p>
+    </td>
+  </tr>
 </table>
 
 </div>
