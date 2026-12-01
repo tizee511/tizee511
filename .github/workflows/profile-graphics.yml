@@ -26,13 +26,48 @@ jobs:
       - uses: actions/checkout@v4
       - name: Prepare output directory
         run: mkdir -p profile
-      - name: Generate stats card
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: 'username=tizee511&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9'
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate public repository statistics
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.request
+          from pathlib import Path
+
+          repos = []
+          page = 1
+          while True:
+              url = f"https://api.github.com/users/tizee511/repos?type=owner&per_page=100&page={page}"
+              request = urllib.request.Request(url, headers={
+                  "Accept": "application/vnd.github+json",
+                  "User-Agent": "profile-graphics",
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+              })
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  batch = json.load(response)
+              repos.extend(r for r in batch if not r["private"])
+              if len(batch) < 100:
+                  break
+              page += 1
+
+          count = len(repos)
+          stars = sum(r["stargazers_count"] for r in repos)
+          forks = sum(r["forks_count"] for r in repos)
+          svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="380" height="190" viewBox="0 0 380 190" role="img" aria-labelledby="title desc">
+          <title id="title">GitHub Public Statistics</title><desc id="desc">Public repositories: {count}; stars received: {stars}; forks: {forks}.</desc>
+          <rect x="1" y="1" width="378" height="188" rx="8" fill="#0d1117" stroke="#30363d"/>
+          <g font-family="Segoe UI, Ubuntu, sans-serif" fill="#c9d1d9" font-size="14">
+          <text x="22" y="33" fill="#58a6ff" font-size="18" font-weight="600">GitHub Public Statistics</text>
+          <path d="M22 49H358" stroke="#30363d"/>
+          <text x="24" y="78">Public repositories</text><text x="350" y="78" text-anchor="end" fill="#58a6ff" font-weight="600">{count}</text>
+          <text x="24" y="110">Stars received</text><text x="350" y="110" text-anchor="end" fill="#58a6ff" font-weight="600">{stars}</text>
+          <text x="24" y="142">Forks received</text><text x="350" y="142" text-anchor="end" fill="#58a6ff" font-weight="600">{forks}</text>
+          <text x="24" y="171" fill="#8b949e" font-size="11">Public repository data only</text>
+          </g></svg>"""
+          Path("profile/stats.svg").write_text(svg + "\n", encoding="utf-8")
+          PY
       - name: Generate language card
         uses: readme-tools/github-readme-stats-action@v1
         with:
@@ -48,6 +83,15 @@ jobs:
           outputs: |
             profile/snake.svg
             profile/snake-dark.svg?palette=github-dark
+      - name: Validate generated graphics
+        run: |
+          for file in profile/stats.svg profile/top-langs.svg profile/snake.svg profile/snake-dark.svg; do
+            test -s "$file"
+            if grep -qiE 'Something went wrong|Resource not accessible by integration|rate limit exceeded' "$file"; then
+              echo "Invalid SVG: $file"
+              exit 1
+            fi
+          done
       - name: Commit generated graphics
         run: |
           git config user.name "github-actions[bot]"
