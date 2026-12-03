@@ -20,7 +20,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-tizee511-181717?style=flat&logo=github&logoColor=white)](https://github.com/tizee511)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%F0%93%86%A9eng-nashwan-hatem%F0%93%85%93%F0%93%86%AA-38599b252)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0E7490?style=flat&logo=github&logoColor=white)]([https://github.com/tizee511/Website-My](https://nashwan-hatem-portfolio.vercel.app/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0E7490?style=flat&logo=github&logoColor=white)](https://nashwan-hatem-portfolio.vercel.app/)
 
 </div>
 
@@ -237,7 +237,7 @@ currently_learning:
     </tr>
     <tr>
       <td align="center">Portfolio</td>
-      <td align="center"><a href="https://github.com/tizee511/Website-My">Website-My</a></td>
+      <td align="center"><a href="https://nashwan-hatem-portfolio.vercel.app/">Website-My</a></td>
     </tr>
     <tr>
       <td align="center">LinkedIn</td>
